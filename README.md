@@ -11,7 +11,7 @@ IMDB Metadata: Additional director and cast details.
 
 MovieLens 32M Dataset: Used for high-granularity audience scoring.
 
-Download Link: MovieLens 32M Dataset
+Download Link: [MovieLens 32M Dataset](https://grouplens.org/datasets/movielens/32m/)
 
 🛠️ How to Set Up (The "Big Data" Steps)
 Because the MovieLens dataset is over 1GB, it is not included in this repository. Follow these steps to run the project:
