@@ -54,7 +54,7 @@ Correlation Heatmap: Relationships between budget, popularity, and ratings.
 
 Decision Tree Map: A visual flow of how the AI makes its "Hit" or "Flop" decisions.
 
-👨‍💻 Author
+👨‍💻 Author:
 Gururaj DS,Abhishek S Gowda,Lingaraj GSB,Kruthik Gowda GR
 
 
